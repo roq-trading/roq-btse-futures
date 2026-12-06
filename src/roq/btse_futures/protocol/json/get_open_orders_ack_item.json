@@ -185,6 +185,10 @@
     {
       "name": "wrapperOrder",
       "type": "std/bool"
+    },
+    {
+      "name": "postOnly",
+      "type": "std/bool"
     }
   ]
 }
