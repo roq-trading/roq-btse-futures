@@ -134,6 +134,10 @@
     {
       "name": "maxPositionsUSDValue",
       "type": "std/double"
+    },
+    {
+      "name": "categoryId",
+      "type": "std/int32"
     }
   ]
 }
